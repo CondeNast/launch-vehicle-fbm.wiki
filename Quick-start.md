@@ -1,0 +1,1 @@
+Follow this guide for how to set up an Application and a Page: https://developers.facebook.com/docs/messenger-platform/guides/quick-start
