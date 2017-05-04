@@ -19,3 +19,5 @@ messenger.on('text', ({text, session}) => {
 
 messenger.start()
 ```
+
+A more full-featured example can be seen at https://github.com/crccheck/messenger-slack-ghost
