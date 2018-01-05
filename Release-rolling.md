@@ -2,6 +2,8 @@ This process is convoluted, but you end up with a single commit with everything 
 
 Remember to adjust the line below to be `npm version major|minor|patch` according to the situation!
 
+All of the "naming things" problems follow the same conventions of `npm version`.
+
 In the `master` branch:
 
 * Update the changelog
