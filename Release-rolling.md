@@ -5,7 +5,7 @@ Remember to adjust the line below to be `npm version major|minor|patch` accordin
 In the `master` branch:
 
 * Update the changelog
-  * Run `changelog-maker`
+  * Run `changelog-maker --simple`
   * add the output to the front of `CHANGELOG.md`
   * Delete the git author fields
   * Add any special notes/copy edits now
