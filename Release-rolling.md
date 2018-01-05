@@ -18,8 +18,6 @@ In the `master` branch:
 
 ## Why so complicated?
 
-The benefits of this technique:
-
-1. everything related to the release is in one commit
+1. everything related to the release is in **one** commit
 2. that commit is in `master` (not in a branch that's then brought in with a merge commit)
 3. the commit is tagged, so the tag shows up in git log to give developers more context
