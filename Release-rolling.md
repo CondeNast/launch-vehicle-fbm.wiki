@@ -11,12 +11,17 @@ In the `master` branch:
   * add the output to the front of `CHANGELOG.md`
   * Delete the git author fields
   * Add any special notes/copy edits now
-* `npm version minor --no-git-tag-version --force` To bump the version number using a tool instead of relying on filthy humans
+* ~~`npm version minor --no-git-tag-version --force`~~ To bump the version number
+* Edit `package.json` To bump the version number. `npm version` still relies on humans to determine if it's a patch/minor/etc so might as well edit it than go through all the options
 * `git commit -am $(cat package.json | jq -r .version)` Add the changelog and any other changes you made to the commit
 * `git tag v$(cat package.json | jq -r .version)` Add the version commit
 * `npm publish` Send the package to NPM
 * `git push origin master --tags` Send HEAD and tags to GitHub
 * `chandler push` Copies the changelog to [GitHub releases](https://github.com/CondeNast/launch-vehicle-fbm/releases)
+
+### Prereleases
+
+Make sure to do `npm publish --tag next`, otherwise, NPM will treat your prerelease as the latest stable version.
 
 ## Why so complicated?
 
