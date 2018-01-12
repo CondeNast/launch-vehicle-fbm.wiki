@@ -4,8 +4,8 @@ Remember to adjust the line below to be `npm version major|minor|patch` accordin
 
 All of the "naming things" problems follow the same conventions of `npm version`.
 
-In the `master` branch:
-
+* `git checkout master` Make sure you're in the `master` branch
+* `git pull` Make sure you're at the head of `master`
 * Update the changelog
   * Run `changelog-maker --simple`
   * add the output to the front of `CHANGELOG.md`
