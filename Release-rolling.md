@@ -22,8 +22,8 @@ Make sure to do `npm publish --tag next`, otherwise, NPM will treat your prerele
 ## Why so complicated?
 
 1. everything related to the release is in **one** commit
-2. that commit is in `master` (not in a branch that's then brought in with a merge commit)
-3. the commit is tagged, so the tag shows up in git log to give developers more context
+2. that commit is in `master` (no release branches, no git-flow `develop`)
+3. the commit is tagged, so the tag shows up in `git log` to give more context
 
 ## Dev/snapshot versions?
 
