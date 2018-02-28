@@ -1,19 +1,19 @@
 This process is convoluted, but you end up with a single commit with everything related to the release.
 
-* `git checkout master` Make sure you're in the `master` branch
-* `git pull` Make sure you're at the head of `master`
-* Update the changelog
-  * Run `changelog-maker --simple`
-  * add the output to the front of `CHANGELOG.md`
-  * Delete the git author fields
-  * Add any special notes/copy edits now
-* ~~`npm version minor --no-git-tag-version --force`~~ To bump the version number
-* Edit `package.json` To bump the version number. `npm version` still relies on humans to determine if it's a patch/minor/etc so might as well edit it than go through all the options
-* `git commit -am $(cat package.json | jq -r .version)` Add the changelog and any other changes you made to the commit
-* `git tag v$(cat package.json | jq -r .version)` Add the version commit
-* `npm publish` Send the package to NPM
-* `git push origin master --tags` Send HEAD and tags to GitHub
-* `chandler push` Copies the changelog to [GitHub releases](https://github.com/CondeNast/launch-vehicle-fbm/releases)
+1. `git checkout master` Make sure you're in the `master` branch
+2. `git pull` Make sure you're at the head of `master`
+3. Update the changelog
+  1. Run `changelog-maker --simple`
+  2. add the output to the front of `CHANGELOG.md`
+  3. Delete the git author fields
+  4. Add any special notes/copy edits now
+4. ~~`npm version minor --no-git-tag-version --force`~~ To bump the version number
+5. Edit `package.json` To bump the version number. `npm version` still relies on humans to determine if it's a patch/minor/etc so might as well edit it than go through all the options
+6. `git commit -am $(cat package.json | jq -r .version)` Add the changelog and any other changes you made to the commit
+7. `git tag v$(cat package.json | jq -r .version)` Add the version commit
+8. `npm publish` Send the package to NPM
+9. `git push origin master --tags` Send HEAD and tags to GitHub
+10. `chandler push` Copies the changelog to [GitHub releases](https://github.com/CondeNast/launch-vehicle-fbm/releases)
 
 ### Prereleases
 
