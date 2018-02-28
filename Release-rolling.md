@@ -1,9 +1,5 @@
 This process is convoluted, but you end up with a single commit with everything related to the release.
 
-Remember to adjust the line below to be `npm version major|minor|patch` according to the situation!
-
-All of the "naming things" problems follow the same conventions of `npm version`.
-
 * `git checkout master` Make sure you're in the `master` branch
 * `git pull` Make sure you're at the head of `master`
 * Update the changelog
@@ -28,3 +24,10 @@ Make sure to do `npm publish --tag next`, otherwise, NPM will treat your prerele
 1. everything related to the release is in **one** commit
 2. that commit is in `master` (not in a branch that's then brought in with a merge commit)
 3. the commit is tagged, so the tag shows up in git log to give developers more context
+
+## Dev/snapshot versions?
+
+Only change versions when you do a release. Dev versions cause more problems than they solve:
+
+* Creates git commits that don't do anything
+* Creates merge conflicts
