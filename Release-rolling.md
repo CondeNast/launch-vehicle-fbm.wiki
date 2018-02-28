@@ -17,7 +17,7 @@ This process is convoluted, but you end up with a single commit with everything 
 
 ### Prereleases
 
-Make sure to do `npm publish --tag next`, otherwise, NPM will treat your prerelease as the latest stable version.
+Make sure to do `npm publish --tag next`, otherwise, NPM will treat your prerelease as the latest stable version. You will never need a npm tag other than `latest` and maybe `next`.
 
 ## Why so complicated?
 
