@@ -29,5 +29,6 @@ Make sure to do `npm publish --tag next`, otherwise, NPM will treat your prerele
 
 Only change versions when you do a release. Dev versions cause more problems than they solve:
 
+* Maintainer has to guess if the next version is a pre-major or pre-minor
 * Creates git commits that don't do anything
 * Creates merge conflicts
